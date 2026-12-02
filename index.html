@@ -305,6 +305,33 @@ table.compare-table .cmp-nett{color:var(--gold); font-weight:700;}
   .overlay-panel{padding:20px;}
 }
 [data-i18n]{}
+
+/* ---------- SPECIAL OFFERS ---------- */
+.offers-section{padding:64px 6vw 58px;background:linear-gradient(135deg,#F5EFE2 0%,#FBF8F1 55%,#EFE5D1 100%);border-bottom:1px solid var(--line)}
+.offers-heading{text-align:center;max-width:760px;margin:0 auto 30px}
+.offers-kicker{font-size:10px;letter-spacing:.22em;font-weight:600;color:var(--gold);margin-bottom:8px}
+.offers-heading h2{font-size:clamp(34px,4vw,48px);font-weight:500;margin:0;color:var(--ink)}
+.offers-heading p{font-size:13px;color:var(--ink-dim);margin:8px 0 0;line-height:1.7}
+.offers-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:1120px;margin:0 auto}
+.offer-card{background:rgba(255,255,255,.86);border:1px solid rgba(169,119,47,.25);border-radius:12px;padding:25px 26px 22px;box-shadow:0 12px 32px rgba(45,34,17,.055);display:flex;flex-direction:column;min-width:0}
+.offer-topline{display:flex;justify-content:space-between;align-items:center;margin-bottom:13px}
+.offer-tag{font-size:9px;letter-spacing:.14em;font-weight:700;color:var(--emerald);background:var(--emerald-soft);padding:7px 9px;border-radius:3px}
+.offer-number{font-family:'Cormorant Garamond',serif;font-size:25px;color:rgba(169,119,47,.55)}
+.offer-card h3{font-size:27px;line-height:1.08;font-weight:500;margin:0 0 17px;min-height:58px}
+.offer-highlight{display:flex;align-items:baseline;gap:12px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:13px 0;margin-bottom:13px;color:var(--ink-dim);font-size:11px}
+.offer-highlight strong{font-family:'Cormorant Garamond',serif;font-size:31px;font-weight:600;color:var(--gold);white-space:nowrap}
+.offer-card>p{font-size:12px;line-height:1.75;color:var(--ink-dim);margin:0 0 12px;min-height:42px}
+.offer-details{border-top:1px solid var(--line);padding:12px 0 15px;font-size:11px;color:var(--ink-dim);line-height:1.75}
+.offer-details summary{cursor:pointer;color:var(--emerald);font-weight:600;letter-spacing:.03em;list-style:none}
+.offer-details summary::-webkit-details-marker{display:none}
+.offer-details summary:after{content:'＋';float:right;color:var(--gold)}
+.offer-details[open] summary:after{content:'－'}
+.offer-details ul{padding-left:18px;margin:12px 0 0}.offer-details li{padding:0 0 7px}
+.offer-cta{display:inline-flex;align-items:center;justify-content:center;margin-top:auto;padding:12px 15px;background:var(--emerald);color:#fff;text-decoration:none;font-size:10px;font-weight:600;letter-spacing:.08em;border-radius:4px;transition:background .2s}
+.offer-cta:hover{background:var(--klcc-deep)}
+.offers-disclaimer{max-width:1120px;margin:19px auto 0;font-size:9px;line-height:1.7;color:var(--ink-dim);opacity:.9}
+@media(max-width:720px){.offers-section{padding:44px 5vw 38px}.offers-grid{grid-template-columns:1fr;gap:13px}.offer-card{padding:21px 19px}.offer-card h3{min-height:0;font-size:25px}.offer-card>p{min-height:0}}
+
 </style>
 </head>
 <body>
@@ -319,6 +346,41 @@ table.compare-table .cmp-nett{color:var(--gold); font-weight:700;}
     <div class="hero-stat"><div class="num">3</div><div class="lbl" data-i18n="statFacing">Facing Directions</div></div>
     <div class="hero-stat"><div class="num">16</div><div class="lbl" data-i18n="statTypes">Unit Types</div></div>
   </div>
+</section>
+
+<section class="offers-section" aria-labelledby="offersTitle">
+  <div class="offers-heading"><div class="offers-kicker" data-i18n="offersKicker">EXCLUSIVE PURCHASE PRIVILEGES</div><h2 id="offersTitle" data-i18n="offersTitle">Special Offers</h2><p data-i18n="offersIntro">Exclusive privileges for selected Divine KLCC residences.</p></div>
+  <div class="offers-grid">
+    <article class="offer-card">
+      <div class="offer-topline"><span class="offer-tag" data-i18n="offer1Tag">LIMITED · FIRST 100 UNITS</span><span class="offer-number">01</span></div>
+      <h3 data-i18n="offer1Title">Minimum Performance Assurance</h3>
+      <div class="offer-highlight"><strong>5% p.a.</strong><span data-i18n="offer1Highlight">Initial 3-year arrangement</span></div>
+      <p data-i18n="offer1Summary">For selected Kampung Baru-facing units, subject to the formal arrangement and eligibility.</p>
+      <details class="offer-details"><summary data-i18n="offerDetails">View full details</summary><ul>
+        <li data-i18n="offer1D1">Limited to the first 100 units and selected Kampung Baru-facing units.</li>
+        <li data-i18n="offer1D2">Initial term of 3 years; any extension for a further 3+3 years is subject to mutual agreement.</li>
+        <li data-i18n="offer1D3">Arrangement is between MapleReserve and the owner, subject to the formal agreement.</li>
+        <li data-i18n="offer1D4">70% pool-sharing distribution of returns above 5% is paid directly to the owner.</li>
+        <li data-i18n="offer1D5">Includes 7 complimentary nights at participating Maple Hospitality Group properties.</li>
+      </ul></details>
+      <a class="offer-cta" href="https://wa.me/60182057030?text=Hi%20Xaven%2C%20I%E2%80%99m%20interested%20in%20the%20Divine%20KLCC%20Minimum%20Performance%20Assurance%20offer." target="_blank" rel="noopener" data-i18n="offerEnquire">Enquire on WhatsApp ↗</a>
+    </article>
+    <article class="offer-card">
+      <div class="offer-topline"><span class="offer-tag" data-i18n="offer2Tag">LIMITED · FIRST 20 UNITS</span><span class="offer-number">02</span></div>
+      <h3 data-i18n="offer2Title">Complimentary MM2H Silver Application Package</h3>
+      <div class="offer-highlight"><strong data-i18n="offer2Highlight">Complimentary</strong><span data-i18n="offer2SubHighlight">MM2H Silver application package</span></div>
+      <p data-i18n="offer2Summary">For eligible purchasers of selected Kampung Baru-facing units.</p>
+      <details class="offer-details"><summary data-i18n="offerDetails">View full details</summary><ul>
+        <li data-i18n="offer2D1">Limited to the first 20 units in total and selected Kampung Baru-facing units.</li>
+        <li data-i18n="offer2D2">SPA must be signed on or after 27 November 2026.</li>
+        <li data-i18n="offer2D3">Application must be made through the CHGP-designated MM2H panel agency only.</li>
+        <li data-i18n="offer2D4">Fees for dependants and additional applicants are excluded.</li>
+        <li data-i18n="offer2D5">Subject to CHGP verification and approval by the relevant Malaysian authorities.</li>
+      </ul></details>
+      <a class="offer-cta" href="https://wa.me/60182057030?text=Hi%20Xaven%2C%20I%E2%80%99m%20interested%20in%20the%20Divine%20KLCC%20MM2H%20Silver%20offer." target="_blank" rel="noopener" data-i18n="offerEnquire">Enquire on WhatsApp ↗</a>
+    </article>
+  </div>
+  <p class="offers-disclaimer" data-i18n="offersDisclaimer">All offers are subject to eligibility, availability, formal written terms, developer confirmation and applicable approvals. The performance arrangement is not a guarantee of risk-free or unconditional returns. Please request and review the official documents before making a purchase decision.</p>
 </section>
 
 <div class="toolbar">
@@ -440,6 +502,12 @@ const AMENITY_VIDEOS = [
 
 const i18n = {
   en:{
+    offersKicker:"EXCLUSIVE PURCHASE PRIVILEGES", offersTitle:"Special Offers", offersIntro:"Exclusive privileges for selected Divine KLCC residences.",
+    offer1Tag:"LIMITED · FIRST 100 UNITS", offer1Title:"Minimum Performance Assurance", offer1Highlight:"Initial 3-year arrangement", offer1Summary:"For selected Kampung Baru-facing units, subject to the formal arrangement and eligibility.",
+    offerDetails:"View full details", offer1D1:"Limited to the first 100 units and selected Kampung Baru-facing units.", offer1D2:"Initial term of 3 years; any extension for a further 3+3 years is subject to mutual agreement.", offer1D3:"Arrangement is between MapleReserve and the owner, subject to the formal agreement.", offer1D4:"70% pool-sharing distribution of returns above 5% is paid directly to the owner.", offer1D5:"Includes 7 complimentary nights at participating Maple Hospitality Group properties.",
+    offer2Tag:"LIMITED · FIRST 20 UNITS", offer2Title:"Complimentary MM2H Silver Application Package", offer2Highlight:"Complimentary", offer2SubHighlight:"MM2H Silver application package", offer2Summary:"For eligible purchasers of selected Kampung Baru-facing units.",
+    offer2D1:"Limited to the first 20 units in total and selected Kampung Baru-facing units.", offer2D2:"SPA must be signed on or after 27 November 2026.", offer2D3:"Application must be made through the CHGP-designated MM2H panel agency only.", offer2D4:"Fees for dependants and additional applicants are excluded.", offer2D5:"Subject to CHGP verification and approval by the relevant Malaysian authorities.",
+    offerEnquire:"Enquire on WhatsApp ↗", offersDisclaimer:"All offers are subject to eligibility, availability, formal written terms, developer confirmation and applicable approvals. The performance arrangement is not a guarantee of risk-free or unconditional returns. Please request and review the official documents before making a purchase decision.",
     heroSub:"Private inventory & nett price desk for the Xaven Investment Desk. Live unit-by-unit pricing across every level, direction and layout.",
     statUnits:"Residences", statLevels:"Levels", statFacing:"Facing Directions", statTypes:"Unit Types",
     all:"All", facUrban:"Ambank View", facKgBaru:"Kampung Baru", facKlcc:"KL City (KLCC)",
@@ -471,6 +539,12 @@ const i18n = {
     cmpType:"Type", cmpFacing:"Facing", cmpSize:"Built-up", cmpPsf:"List PSF", cmpList:"List Price", cmpNett:"Nett Price", cmpNettPsf:"Nett PSF", cmpCarpark:"Carpark", cmpOpen:"Open",
   },
   zh:{
+    offersKicker:"尊享购房礼遇", offersTitle:"特别优惠", offersIntro:"Divine KLCC 指定住宅单位专属礼遇。",
+    offer1Tag:"限量 · 首100个单位", offer1Title:"最低表现保障计划", offer1Highlight:"首阶段3年合作安排", offer1Summary:"适用于指定甘榜峇鲁朝向单位，须符合资格并以正式协议为准。",
+    offerDetails:"查看完整详情", offer1D1:"仅限首100个单位及指定甘榜峇鲁朝向单位。", offer1D2:"首阶段为3年；之后任何延长3+3年的安排须经双方同意。", offer1D3:"安排由 MapleReserve 与业主签订，具体以正式协议为准。", offer1D4:"超过5%的回报部分按70%收益池分享机制分配，并直接支付给业主。", offer1D5:"附送7晚 Maple Hospitality Group 指定酒店住宿。",
+    offer2Tag:"限量 · 首20个单位", offer2Title:"免费 MM2H Silver 申请配套", offer2Highlight:"免费申请配套", offer2SubHighlight:"MM2H Silver 申请", offer2Summary:"适用于符合条件的指定甘榜峇鲁朝向单位买家。",
+    offer2D1:"总数仅限首20个单位，并只适用于指定甘榜峇鲁朝向单位。", offer2D2:"买卖合约（SPA）须于2026年11月27日或之后签署。", offer2D3:"申请必须通过 CHGP 指定的 MM2H 合作代理机构办理。", offer2D4:"家属及额外申请人的费用不包括在内。", offer2D5:"须经 CHGP 核实，并以马来西亚相关政府部门最终批准为准。",
+    offerEnquire:"WhatsApp 查询 ↗", offersDisclaimer:"所有优惠均须符合资格及供应条件，并以正式书面条款、发展商确认为准，同时须取得适用批准。表现保障安排并非无风险或无条件回报保证。作出购房决定前，请索取并审阅正式文件。",
     heroSub:"Xaven 投资台专用私人库存与净价查询系统。涵盖每个楼层、朝向与户型的实时单位报价。",
     statUnits:"住宅单位", statLevels:"楼层", statFacing:"朝向", statTypes:"户型",
     all:"全部", facUrban:"Ambank景观", facKgBaru:"甘榜峇鲁朝向", facKlcc:"吉隆坡市中心 (KLCC) 朝向",
